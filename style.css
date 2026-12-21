@@ -52,3 +52,8 @@ nav a:hover { text-decoration: underline; }
 .feature b { display: block; margin-bottom: 2px; }
 footer { color: #fff; text-align: center; font-size: 14px; margin-top: 28px; }
 footer a { color: #fff; }
+.status { color: #fff; font-weight: 800; font-size: 18px; margin: 0 0 14px; text-shadow: 0 1px 0 rgba(94, 29, 0, .5); }
+.qr { margin: 22px auto 0; width: 210px; background: var(--card); border: 4px solid var(--ink); border-radius: 18px; padding: 12px; }
+.qr #qrcode svg { display: block; width: 100%; height: auto; }
+.qr p { margin: 6px 0 0; font-size: 14px; font-weight: 700; }
+.more a { color: #fff; font-weight: 700; }
