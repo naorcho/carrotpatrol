@@ -1,0 +1,13 @@
+# Carrot Patrol
+
+> A free tap game for kids from 4, for iPhone, iPad and Android. Cheeky groundhogs pop out of their holes to steal carrots; tap them to bonk them back down. 20 garden levels, no reading needed, child-safe ads that a one-time purchase removes, no accounts and no personal data collected. Made by Naor Melamed.
+
+## Get the game
+- [App Store (iPhone, iPad)](https://apps.apple.com/app/id6837397329)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=com.naormelamed.carrotpatrol)
+- [Trailer on YouTube](https://youtu.be/XK8OBF4jqXA)
+
+## Pages
+- [Home](https://carrotpatrol.com/): what the game is, screenshots, questions parents ask
+- [Support](https://carrotpatrol.com/support.html): how to play, the critters, stars, sound, removing ads, contact
+- [Privacy policy](https://carrotpatrol.com/privacy.html): no personal data, child-directed non-personalised ads
